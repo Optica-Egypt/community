@@ -20,7 +20,7 @@ Want to start with a small reproducible example? Head over to [`Optica-Egypt/pho
 
 ## Ground Rules
 
-- **No AI model training on student work**: this repository uses the Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0 (`LICENSE`) and `TDM-Reservation: 1` opt-out. Read [NO_AI_TRAINING.md](NO_AI_TRAINING.md).
+- **No AI model training or automated AI use on student work**: this repository uses the Optica Egypt Educational and Scientific License (No AI Training or Automated AI Use) v1.1 (`LICENSE`) and `TDM-Reservation: 1` opt-out, forbidding both AI training and automated AI/RAG/agent ingestion without explicit prior written permission. Read [NO_AI_TRAINING.md](NO_AI_TRAINING.md) for enforcement and non-OSI license trade-offs.
 - **Academic integrity and AI policy**: generative AI is strictly prohibited on small problems, starter issues (`good first issue`, `no-ai`), and introductory exercises. Larger independent projects must disclose any permitted Tier 2 assistance and verify all physics independently. Read the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md).
 - Do not post confidential laboratory data, licensed foundry PDK files, passwords, or private personal contact details.
 - Credit original authors and clearly note any reuse restrictions or licenses.

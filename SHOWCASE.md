@@ -20,6 +20,7 @@ This directory highlights public optics and photonics repositories shared by stu
 
 ## Ground Rules
 
+- Follow the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md): no generative AI on small problems or starter issues, and full disclosure plus independent human verification for any permitted Tier 2 assistance on larger projects.
 - Do not share confidential laboratory data, licensed foundry PDK files, credentials, or private personal contact details.
 - Obtain permission from authors and supervisors before sharing a project publicly.
 - Record license terms, software versions, and reproduction steps clearly.

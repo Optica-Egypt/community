@@ -20,6 +20,7 @@ This directory highlights public optics and photonics repositories shared by stu
 
 ## Ground Rules
 
+- **No AI model training**: student showcases and this directory are protected under the Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0 and `TDM-Reservation: 1`. Copy the self-protection guide in [NO_AI_TRAINING.md](NO_AI_TRAINING.md) to protect your own repository.
 - Follow the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md): no generative AI on small problems or starter issues, and full disclosure plus independent human verification for any permitted Tier 2 assistance on larger projects.
 - Do not share confidential laboratory data, licensed foundry PDK files, credentials, or private personal contact details.
 - Obtain permission from authors and supervisors before sharing a project publicly.

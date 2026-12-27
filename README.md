@@ -1,2 +1,25 @@
-# community
-Student project showcases, collaborator invitations, and open-source review requests for Optica Egypt.
+# Optica Egypt Community Hub
+
+This repository is the public coordination space for students, university chapters, researchers, and engineers sharing open-source optics and photonics projects with the [Optica Egypt Local Section](https://optica-egypt.com/).
+
+## How to Participate
+
+### Showcase a Student Project (Keep Ownership)
+1. Publish your graduation project, simulation notebook, or photonic layout in your own GitHub repository.
+2. Open an issue here using the **Student Project Showcase** template with your repository link, license, status, and the kind of review or help you want.
+3. If you want hands-on review from section mentors, invite an Optica Egypt maintainer as a collaborator on your repository.
+
+### Request a Review or Collaborator Match
+Looking for feedback on waveguide geometry, FDTD convergence, Python packaging, or documentation? Open an issue describing:
+- The physical problem and tool stack (`gdsfactory`, `Femwell`, `Meep`, `KLayout`, or analytic Python).
+- The exact question or pull request you want reviewed.
+- Expected run time and how to reproduce the result.
+
+### Contribute Code Directly
+Want to start with a small reproducible example? Head over to [`Optica-Egypt/photonics-examples`](https://github.com/Optica-Egypt/photonics-examples) and pick a `good first issue`.
+
+## Ground Rules
+
+- Do not post confidential laboratory data, licensed foundry PDK files, passwords, or private personal contact details.
+- Credit original authors and clearly note any reuse restrictions or licenses.
+- Contact the section privately at [optica-egypt.com/join](https://optica-egypt.com/join?type=general#participate) or `info@optica-egypt.com`.
